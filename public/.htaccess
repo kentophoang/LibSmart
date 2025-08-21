@@ -1,0 +1,5 @@
+# .htaccess cho thư mục public để chuyển mọi request về index.php (Front Controller)
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
